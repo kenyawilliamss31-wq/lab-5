@@ -1,4 +1,4 @@
-const form = document.querySelector("#country-form");
+const form = document.querySelector("#country-form"); 
 const country = document.querySelector("#country");
 const countryName = document.querySelector("#country-name");
 const capital = document.querySelector("#capital");
