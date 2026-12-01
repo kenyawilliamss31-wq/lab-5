@@ -12,4 +12,4 @@
 | Jamaica | worked fine |
 | Brazil | worked fine ||
 
-Additional detail implemented:
+Additional detail implemented: demonym what people from there are called, like Ghanaian
