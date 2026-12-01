@@ -8,9 +8,8 @@
 
 ## Part 4: Testing
 | Country | Result / issues |
-| --- | --- |
-| | |
-| | |
-| | |
+| Ghana | worked fine |
+| Jamaica | worked fine |
+| Brazil | worked fine ||
 
 Additional detail implemented:

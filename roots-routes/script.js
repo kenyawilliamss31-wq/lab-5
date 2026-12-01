@@ -6,6 +6,7 @@ const region = document.querySelector("#region");
 
 const subregion = document.querySelector("#subregion");
 const population = document.querySelector("#population");
+const demonym = document.querySelector("#demonym");
 
 form.addEventListener("submit", function(event) {
         event.preventDefault();
@@ -27,7 +28,7 @@ form.addEventListener("submit", function(event) {
             region.textContent = data.region;
             subregion.textContent = data.subregion;
             population.textContent = data.population;
-            // TODO J10: Display your additional detail (Part 4).
+            demonym.textContent = data.demonym;
         })
         .catch(error => {
             console.error(error);
