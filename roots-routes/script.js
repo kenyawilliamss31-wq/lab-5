@@ -4,29 +4,29 @@ const countryName = document.querySelector("#country-name");
 const capital = document.querySelector("#capital");
 const region = document.querySelector("#region");
 
-// TODO J1: Select the subregion and population elements using querySelector.
+const subregion = document.querySelector("#subregion");
+const population = document.querySelector("#population");
 
 form.addEventListener("submit", function(event) {
-    // TODO J2: Prevent the default form submission.
+        event.preventDefault();
 
-    // TODO J3: Retrieve the dropdown value and store it in selectedCountry.
+        const selectedCountry = country.value;
     
     const url = "https://countries.dev/alpha/" + selectedCountry;
     countryName.textContent = "Loading...";
 
-    // TODO J4: Use fetch() to request information from url.
-    
-    // TODO J5: Add a .then() that parses the response as JSON.
+       fetch(url)
+        .then(response => response.json())
     
     // Insert both lines directly above the .then() below.
         .then(data => {
             console.log(data);
             countryName.textContent = data.name;
 
-            // TODO J6: Display the capital.
-            // TODO J7: Display the region.
-            // TODO J8: Display the subregion.
-            // TODO J9: Display the population.
+            capital.textContent = data.capital;
+            region.textContent = data.region;
+            subregion.textContent = data.subregion;
+            population.textContent = data.population;
             // TODO J10: Display your additional detail (Part 4).
         })
         .catch(error => {
